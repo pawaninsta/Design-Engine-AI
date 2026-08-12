@@ -1,0 +1,39 @@
+# OS cruft
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor / tooling
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (only if tooling ever lands here — this repo is not app code)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.env
+.env.local
+
+# Deliberately NOT ignored: assets/ and moodboard/
+# The images are the point of this repo. Commit them.
+
+# ---------------------------------------------------------------------------
+# Note on size: the working tree is ~79 MB and the .git directory ~88 MB,
+# because the 2k sticker PNGs run 6-7 MB each and Git keeps every superseded
+# version forever. Plain Git still handles this, but the next batch of large
+# generated assets is the point to switch to Git LFS:
+#
+#   git lfs install
+#   git lfs track "*.png" "*.jpg" "*.webp" "*.avif" "*.ai" "*.pdf"
+#   git add .gitattributes
+#
+# Do that as a deliberate migration, not casually — LFS rewrites how existing
+# history stores these files.
+# ---------------------------------------------------------------------------

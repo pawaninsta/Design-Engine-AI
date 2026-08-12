@@ -1,0 +1,26 @@
+# OS cruft
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor / tooling
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.env
+.env.local
+
+# Excluded: exceeds GitHub's 100 MB per-file hard limit.
+# Regenerate locally or migrate to Git LFS if it must be tracked.
+brand-design/moodboard/WL-approved-2026-08-12.zip

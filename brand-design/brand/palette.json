@@ -1,0 +1,46 @@
+{
+  "_comment": "Machine-readable mirror of brand/color-palette.md and references/figma-extract/design-system-tokens.md. Scripts read this; humans read the .md. If they disagree, the .md is the source of truth and this file is the bug.",
+  "refresh_by": "2026-11-11",
+  "default_system": "north-star",
+  "_default_reason": "Per decisions/0001, imagery follows the North Star until system-reconciliation.md is closed. palette-check.py judges generated imagery, so it defaults here.",
+
+  "systems": {
+    "north-star": {
+      "authority": "imagery, packaging, print, stickers, badges",
+      "status": "starting values, not yet locked — see brand/system-reconciliation.md",
+      "colors": [
+        { "name": "dark-chrome",  "hex": "#1A1614", "role": "base",    "use": "backgrounds, chrome, the canvas everything sits on" },
+        { "name": "brass",        "hex": "#B08D57", "role": "accent",  "use": "CTAs, prices, chevrons, underlines, key-word highlights" },
+        { "name": "oxblood",      "hex": "#5E1914", "role": "reserve", "use": "Vault / trophy / allocated ONLY", "reserved": true },
+        { "name": "parchment",    "hex": "#F3ECE0", "role": "text",    "use": "primary text and overlays on dark photography" },
+        { "name": "cellar-stone", "hex": "#8A8178", "role": "neutral", "use": "secondary text, dividers, quiet UI" },
+        { "name": "amber",        "hex": "#C6772F", "role": "warm",    "use": "photographic warmth, glows, seasonal — never a UI fill" }
+      ]
+    },
+
+    "figma": {
+      "authority": "UI and web build only",
+      "status": "the currently shipped token set — light, black-and-orange",
+      "colors": [
+        { "name": "fig-primary-700",  "hex": "#9E5700", "role": "accent",  "use": "primary orange" },
+        { "name": "fig-secondary-300","hex": "#E9C16F", "role": "accent",  "use": "secondary gold — nearest existing token to brass" },
+        { "name": "fig-tertiary-100", "hex": "#F8F3E8", "role": "text",    "use": "cream — effectively the same as parchment" },
+        { "name": "fig-neutral-white","hex": "#FFFFFF", "role": "base",    "use": "canvas" },
+        { "name": "fig-neutral-1000", "hex": "#000000", "role": "text",    "use": "primary text on light" }
+      ]
+    }
+  },
+
+  "tolerance": {
+    "_comment": "CIE76 delta-E bands used by scripts/palette-check.py.",
+    "ok_max": 6,
+    "near_miss_max": 14,
+    "min_share_judged": 0.04,
+    "_min_share_reason": "Colours occupying under 4% of the frame are slivers and specular highlights, not the image's palette."
+  },
+
+  "known_photographic_neutrals": {
+    "_comment": "Generated photography legitimately contains colours that are not brand tokens: skin, wood, liquid, smoke. palette-check flags what CARRIES the frame, and these are the expected near-neighbours that should not panic a reviewer.",
+    "expected": ["deep shadow near-black", "oak brown", "amber liquid", "warm highlight cream"]
+  }
+}

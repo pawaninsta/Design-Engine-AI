@@ -1,0 +1,61 @@
+{
+  "_comment": "Strings the image model is ALLOWED to render, and how they must be spelled. Drives scripts/text-in-image.py. This file exists because of a real incident: six Bruzo Fest stickers shipped with generated lettering before the festival's spelling was confirmed, and the name is now Brewzle Fest. Generated lettering is not a typo risk in theory — it already cost us a set.",
+  "refresh_by": "2026-11-11",
+  "policy": {
+    "photographic": "DENY — no rendered text of any kind. Copy is live overlay in the text-safe zone. See brand/photography-and-imagery.md.",
+    "engraved": "ALLOW-LISTED — engraved plates carry tracked caps and ribbon banners as part of the form. Every string must appear below.",
+    "mascot": "ALLOW-LISTED — the arced WHISKEY LIBRARY wordmark IS the composition. Every string must appear below."
+  },
+  "required": {
+    "_comment": "Strings that MUST be present and correctly spelled when the track renders lettering at all.",
+    "mascot": [
+      "WHISKEY LIBRARY"
+    ]
+  },
+  "allowed": {
+    "_comment": "Case-insensitive. A rendered string not matching any entry here is a HARD BOUNCE — it is either a misspelling or invented copy.",
+    "identity": [
+      "WHISKEY LIBRARY",
+      "WHISKEYLIBRARY.COM",
+      "WL",
+      "BY WHISKEY LIBRARY"
+    ],
+    "engraved_claims": [
+      "CURATED",
+      "SINGLE BARREL",
+      "SMALL BATCH",
+      "MYSTERY BOX",
+      "BOURBON",
+      "ALLOCATED",
+      "VAULT",
+      "LIMITED RELEASE"
+    ],
+    "occasions": [
+      "BREWZLE FEST",
+      "HOLIDAY POUR",
+      "DUCKS & DRAMS",
+      "GIVE THANKS SIP SLOWLY",
+      "FREEDOM TASTES BETTER AGED",
+      "RAISE A GLASS TO THE HEROES WE CALL DAD",
+      "RAISE A GLASS TO THE LEGENDS WE CALL DAD",
+      "BREWZLE FEST 2026",
+      "OPELIKA ALABAMA",
+      "CRAFT BOURBON FESTIVAL"
+    ],
+    "year_stamps": [
+      "2025",
+      "2026"
+    ]
+  },
+  "retired": {
+    "_comment": "Strings that were once rendered and must now NEVER appear. text-in-image.py treats a hit here as a hard bounce with a named reason.",
+    "BRUZO FEST": "Misspelling. The festival is BREWZLE FEST. Six stickers were generated with this spelling on 2026-08-11 and withdrawn.",
+    "BRUZO": "See BRUZO FEST."
+  },
+  "notes": {
+    "official_wordmarks": "Where a third party (a festival, a partner distillery) has an official wordmark, generated lettering is a placeholder only. Re-set it in real type before print — a generated glyph set is not a licensed typeface. See asset-types/sticker.md.",
+    "ocr_is_advisory_on_engraved": "Fine engraved tracked caps OCR poorly. On the engraved track, treat a no-read as inconclusive and check by eye; treat a confident wrong read as a bounce.",
+    "brewzle_fest_facts": "Verified 2026-08-11 from press coverage: Brewzle Fest 2026 is Saturday 29 August 2026 at the Bottling Plant Event Center, Opelika, Alabama. Third year. Founded by TJ Gamble (YouTube 'Brewzle', ~860k subs). 35+ craft distilleries. Presented by Sprayberry Bottle Shop; supports Carter's Hope Foundation. SPRAYBERRY BOTTLE SHOP and CARTER'S HOPE FOUNDATION are deliberately NOT allow-listed - putting a third party's name on our sticker is a partnership decision, not a design one.",
+    "co_brand_second_mark": "A co-brand partner's mark is never generated - same rule as our own. Reserve a cartouche and composite the supplied file. As of 2026-08-11 the requested partner 'Scalabria' does not resolve to any bourbon, cigar or spirits brand; spelling and logo file are outstanding. See docs/UNKNOWNS.md."
+  }
+}

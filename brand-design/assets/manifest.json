@@ -1,0 +1,226 @@
+{
+ "_comment": "Which file is the real one. Resolve every asset through this manifest, never from memory of a filename. Verified against disk on 2026-08-11. .claude/hooks/session-start.py re-verifies every path on session start — a manifest that does not resolve is a blocker, not a detail.",
+ "verified_on": "2026-08-11",
+ "refresh_by": "2026-11-11",
+ "root": "assets/",
+ "logo": {
+  "_rule": "The mark is NEVER generated, redrawn, traced or recreated. It is placed from the master file below. Usage rules: brand/logo-and-marks.md.",
+  "clear_space": "minimum the height of the book emblem on all four sides",
+  "min_width_px_with_wordmark": 120,
+  "_min_width_note": "Below ~120px wide, drop the wordmark and use the emblem alone (id: emblem). The flourish and bevel do not survive small sizes.",
+  "lockups": [
+   {
+    "id": "emblem-wordmark-arched",
+    "number": "1",
+    "description": "Emblem above, wordmark below on one arched line — cream + gold on black",
+    "master": "logos/whiskey-library/1.ai",
+    "print": "logos/whiskey-library/1.pdf",
+    "preview": "logos/whiskey-library/1.jpg",
+    "permitted_uses": [
+     "site header on dark",
+     "dark backgrounds"
+    ]
+   },
+   {
+    "id": "emblem-wordmark-wide",
+    "number": "2",
+    "description": "Same as 1, wider single line",
+    "master": "logos/whiskey-library/2.ai",
+    "print": "logos/whiskey-library/2.pdf",
+    "preview": "logos/whiskey-library/2.jpg",
+    "permitted_uses": [
+     "site header on dark",
+     "wide horizontal lockups"
+    ]
+   },
+   {
+    "id": "emblem-wordmark-stacked",
+    "number": "3",
+    "description": "Emblem above, wordmark stacked on two lines — the boldest lockup",
+    "master": "logos/whiskey-library/3.ai",
+    "print": "logos/whiskey-library/3.pdf",
+    "preview": "logos/whiskey-library/3.jpg",
+    "permitted_uses": [
+     "hero moments",
+     "print",
+     "packaging"
+    ]
+   },
+   {
+    "id": "tonal-emboss",
+    "number": "7",
+    "description": "Tonal / emboss version, dark on dark",
+    "master": "logos/whiskey-library/7.ai",
+    "print": "logos/whiskey-library/7.pdf",
+    "preview": "logos/whiskey-library/7.jpg",
+    "permitted_uses": [
+     "tonal moments on photography"
+    ]
+   },
+   {
+    "id": "mono-emblem-wordmark",
+    "number": "7b",
+    "description": "Emblem + one-line wordmark, black on white",
+    "master": "logos/whiskey-library/7b.ai",
+    "print": "logos/whiskey-library/7b.pdf",
+    "preview": "logos/whiskey-library/7b.jpg",
+    "permitted_uses": [
+     "light documents",
+     "printed collateral on white"
+    ]
+   },
+   {
+    "id": "mono-wordmark-only",
+    "number": "7c",
+    "description": "Wordmark only, black on white, no emblem",
+    "master": "logos/whiskey-library/7c.ai",
+    "print": "logos/whiskey-library/7c.pdf",
+    "preview": "logos/whiskey-library/7c.jpg",
+    "permitted_uses": [
+     "light documents where the emblem does not fit"
+    ]
+   },
+   {
+    "id": "mono-emblem-stacked",
+    "number": "7d",
+    "description": "Emblem + stacked wordmark, black on white",
+    "master": "logos/whiskey-library/7d.ai",
+    "print": "logos/whiskey-library/7d.pdf",
+    "preview": "logos/whiskey-library/7d.jpg",
+    "permitted_uses": [
+     "light documents",
+     "print on white"
+    ]
+   },
+   {
+    "id": "emblem",
+    "number": "8",
+    "description": "Emblem only — open book with bottle silhouette and flourish",
+    "master": "logos/whiskey-library/8.ai",
+    "print": null,
+    "preview": "logos/whiskey-library/8.jpg",
+    "permitted_uses": [
+     "favicon",
+     "avatars",
+     "small marks",
+     "below 120px"
+    ],
+    "gap": "No .pdf print master. Every other lockup has one. Export from 8.ai before any print job uses the emblem alone."
+   },
+   {
+    "id": "emblem-wl-monogram",
+    "number": "Whiskey X1",
+    "description": "Emblem + WL monogram",
+    "master": "logos/whiskey-library/Whiskey X1.ai",
+    "print": null,
+    "preview": "logos/whiskey-library/Whiskey-X1.jpg",
+    "permitted_uses": [
+     "app icon",
+     "tight square crops"
+    ]
+   },
+   {
+    "id": "emblem-url",
+    "number": "Whiskey x2",
+    "description": "Emblem + WhiskeyLibrary.com",
+    "master": "logos/whiskey-library/Whiskey x2.ai",
+    "print": null,
+    "preview": "logos/whiskey-library/Whiskey-x2.jpg",
+    "permitted_uses": [
+     "merch",
+     "collateral carrying the URL"
+    ]
+   },
+   {
+    "id": "roundel",
+    "number": "Whiskey x3",
+    "description": "Circular badge / roundel",
+    "master": "logos/whiskey-library/Whiskey x3.ai",
+    "print": null,
+    "preview": "logos/whiskey-library/Whiskey-x3.jpg",
+    "permitted_uses": [
+     "seals",
+     "stamps",
+     "back-of-card"
+    ]
+   },
+   {
+    "id": "unidentified-r4",
+    "number": "Whiskey r4",
+    "description": "UNKNOWN — .ai only, never opened",
+    "master": "logos/whiskey-library/Whiskey r4.ai",
+    "print": null,
+    "preview": null,
+    "permitted_uses": [],
+    "status": "DO NOT USE",
+    "gap": "No preview and no identification. Open it, identify the lockup, then either give it a real entry or delete the file. Tracked in docs/UNKNOWNS.md."
+   }
+  ]
+ },
+ "partner_marks": {
+  "_rule": "Third-party trademarks. Never restyled, never recoloured, never redrawn to match us. If a knocked-out or parchment version is needed, REQUEST IT FROM THE SUPPLIER. See decisions/0004.",
+  "path": "logos/partner-brands/",
+  "format": "png, black or single-colour on white",
+  "count": 16,
+  "brands": [
+   "augusta-distillery",
+   "blue-run-spirits",
+   "buffalo-trace",
+   "doc-holliday",
+   "fort-hamilton",
+   "four-roses",
+   "hard-truth-distilling",
+   "hidden-barn",
+   "james-e-pepper",
+   "kings-family-distillery",
+   "michters",
+   "old-elk",
+   "peg-leg-porker",
+   "penelope-bourbon",
+   "rare-character",
+   "starlight-distillery"
+  ],
+  "gap": "All are dark-on-white. A dark-luxe brand page needs knocked-out versions that we do not have and may not make ourselves."
+ },
+ "print": {
+  "tasting_cards": {
+   "path": "print/tasting-cards/",
+   "files": [
+    "1.png",
+    "3.png"
+   ],
+   "description": "Bourbon Mystery Box card backs. Gold engraved line art on parchment.",
+   "role": "These DEFINE the engraved illustration system (System A). Treat as reference, not decoration.",
+   "note": "2.png (The Dragonslayer) was removed in commit 231eda5 — it was not up to standard."
+  }
+ },
+ "stickers": {
+  "path": "stickers/",
+  "status": "POPULATED but UNAPPROVED as of 2026-08-11",
+  "_status_detail": "Supersedes the earlier 'currently empty' note, which predated commits 5e90260 and 7eb02e7. stickers/brewzle-fest/ holds 6 mascot-badge PNGs (System B, style-referenced, gpt_image_2) — the team has said these are the right direction. stickers/brewzle-fest-diecut/ holds 6 shaped die-cut PNGs that are OUT OF SYSTEM — they belong to no defined track and were rejected on aesthetic grounds; see docs/UNKNOWNS.md #16. brewzle-fest-diecut/brewzle-fest-rickhouse.png additionally renders the invented string 'KENTUCKY RICKHOUSE No. 7', which is not in generation/approved-copy.json — a hard rule-3 bounce that scripts/text-in-image.py PASSED because OCR never read it. Nothing in stickers/ is approved for print.",
+  "reference_set": {
+   "path": "../moodboard/reference/sticker-style/",
+   "count": 9,
+   "description": "The nine existing Whiskey Library stickers. OURS, not third-party study material.",
+   "role": "The defining reference for System B — Mascot Badge, and the style anchor to pass into any new sticker generation.",
+   "default_style_reference": "../moodboard/reference/sticker-style/wl-sticker-heroes-we-call-dad.png",
+   "_default_reason": "Cleanest example of the system per that folder's README.",
+   "premium_style_reference": "../moodboard/reference/sticker-style/wl-sticker-bourbon-mystery-box.png",
+   "outliers": {
+    "wl-sticker-engraved-portrait.png": "System A, not a mascot badge.",
+    "wl-sticker-logo-on-black.png": "Identity sticker, not a badge."
+   }
+  }
+ },
+ "fonts": {
+  "path": "fonts/",
+  "status": "EMPTY — licences unconfirmed",
+  "playfair_display": "SIL OFL, open source — fine to commit once needed.",
+  "body_face": "UNRESOLVED three ways: Inter (brand/typography.md) vs Satoshi (Figma branding board) vs Inter (Figma type tokens). Satoshi is commercially licensed and its terms need checking before it is committed or handed to an agency. See docs/UNKNOWNS.md."
+ },
+ "generated_plates": {
+  "path": "../moodboard/approved/",
+  "status": "EMPTY",
+  "note": "The earlier set was removed in 231eda5 — not up to standard. The buckets most needing filling are brass-on-black palette-in-the-wild and oxblood reserve moments, which have no usable reference, found or generated."
+ }
+}
