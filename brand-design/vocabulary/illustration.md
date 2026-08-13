@@ -66,7 +66,9 @@ still a lint failure.
 ## Frontier ◐
 
 - ◐ **`eng-inverse-on-near-black`** — parchment line art on near-black. Stated in the rules,
-  never shipped. The obvious next step and it costs one generation to prove.
+  never shipped. The obvious next step and it costs one generation to prove. *First candidate
+  produced 2026-08-13 (the 42×17 table banner, `assets/print/table-banner/`) — still ◐ until it
+  ships and holds up; see ledger 2026-08.*
 
 ---
 

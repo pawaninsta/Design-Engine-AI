@@ -192,6 +192,14 @@
    "description": "Bourbon Mystery Box card backs. Gold engraved line art on parchment.",
    "role": "These DEFINE the engraved illustration system (System A). Treat as reference, not decoration.",
    "note": "2.png (The Dragonslayer) was removed in commit 231eda5 — it was not up to standard."
+  },
+  "table_banner": {
+   "path": "print/table-banner/",
+   "master": "print/table-banner/wl-table-banner-42x17.svg",
+   "proof": "print/table-banner/wl-table-banner-42x17-proof-150dpi.png",
+   "description": "42x17in cloth table banner. Engraved System A frame (parchment on dark-chrome, first use of eng-inverse-on-near-black) with lockup 3 composited from the logo master.",
+   "status": "CANDIDATE as of 2026-08-13 — awaiting team approval and vendor confirmation of fabric specs (docs/UNKNOWNS.md). Not approved for print.",
+   "provenance": "Generated recraft_v4_1 vector, job 97274036; palette-snapped to two tokens; logo vector-extracted from logos/whiskey-library/3.pdf with the mark untouched. Full receipt in print/table-banner/README.md; ledger 2026-08."
   }
  },
  "stickers": {
