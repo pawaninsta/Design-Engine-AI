@@ -59,6 +59,30 @@ Generation:   Higgsfield recraft_v4_1, model_type vector, resolution 2k,
 - Mark: 3.52 × 2.50 in, optical centre of the reserve (canvas y 725–975),
   clear space to the nearest ornament = one emblem height above and below.
 
+## Visual review — 2026-08-13, verdict FIX, fixes applied
+
+The visual-review gate returned **FIX** on the artwork. Outcome per finding:
+
+- **Hard bounce (aspect):** the 16:9 artwork master cannot make a 42×17 print directly, and
+  its `preserveAspectRatio="none"` would stretch silently. **Fixed** — the final master is a
+  true 42×17 canvas with the artwork placed at exact aspect (`xMidYMid meet`) on extended
+  dark-chrome ground, and `artwork/frame-palette-snapped.svg` now declares `xMidYMid meet`.
+  ⚠️ `artwork/frame-raw-model-output.svg` is kept **byte-exact as the model returned it**
+  (it carries the signed Recraft C2PA provenance manifest, which any edit invalidates — the
+  snapped copy's signature is already void, so the raw file is the provenance master). It
+  still says `preserveAspectRatio="none"`: never place it directly.
+- **Acorn asymmetry from the palette snap:** left acorn body flattened, right kept hatch
+  strokes. An all-greys→dark alternative snap was built and compared at 2×: it damages both
+  acorns worse. **Accepted as a known nit** — fixing it needs vector surgery on generated
+  artwork (rule zero) or a re-spend; the team can call for either.
+- **Unregistered generation:** fixed — ledger row, manifest entry, UNKNOWNS #21/#22 landed
+  in commit `ac5478e`.
+- **Open team calls (not defaulted here):** (1) the drawing's hand is heavier than the
+  tasting cards — silhouette/woodcut weight rather than fine banknote line. Arguably right at
+  banner viewing distance, but sanctioning a "banner-weight" cut of System A is the team's
+  decision — UNKNOWNS #23. (2) The icon-row glass came back a stemmed goblet, not the cards'
+  Glencairn; name the glass shape explicitly in any re-spend.
+
 ## Printer notes (stated, not confirmed — UNKNOWNS #3/#4)
 
 - Deliver the **SVG master** where the vendor accepts vector; the PNG proof is
